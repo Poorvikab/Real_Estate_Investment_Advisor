@@ -1,0 +1,14 @@
+artifact_uri: file:///c:\Users\poorv\Desktop\Real_Estate_Investment_Advisor\notebooks\mlruns/906722970876961610/9599f2377e974ac78f12d705408b379e/artifacts
+end_time: 1777958659896
+entry_point_name: ''
+experiment_id: '906722970876961610'
+lifecycle_stage: active
+run_id: 9599f2377e974ac78f12d705408b379e
+run_name: Linear_Regression
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1777958654048
+status: 3
+tags: []
+user_id: poorv

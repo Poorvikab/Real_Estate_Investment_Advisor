@@ -1,0 +1,10 @@
+artifact_location: file:///c:\Users\poorv\Desktop\Real_Estate_Investment_Advisor\notebooks\mlruns/906221706470023588/models/m-edf6096b8ec34b09bcd5be77c0faa64a/artifacts
+creation_timestamp: 1777960188112
+experiment_id: '906221706470023588'
+last_updated_timestamp: 1777960193728
+model_id: m-edf6096b8ec34b09bcd5be77c0faa64a
+model_type: null
+name: Random_Forest
+source_run_id: 6113bb7d253e4aa384746b205867b922
+status: 2
+status_message: null

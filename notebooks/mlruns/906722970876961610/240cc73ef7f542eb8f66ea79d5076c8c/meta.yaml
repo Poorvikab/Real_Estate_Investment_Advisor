@@ -1,0 +1,14 @@
+artifact_uri: file:///c:\Users\poorv\Desktop\Real_Estate_Investment_Advisor\notebooks\mlruns/906722970876961610/240cc73ef7f542eb8f66ea79d5076c8c/artifacts
+end_time: 1777960348692
+entry_point_name: ''
+experiment_id: '906722970876961610'
+lifecycle_stage: active
+run_id: 240cc73ef7f542eb8f66ea79d5076c8c
+run_name: Random_Forest
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1777960302412
+status: 3
+tags: []
+user_id: poorv

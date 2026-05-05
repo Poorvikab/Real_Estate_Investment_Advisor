@@ -1,0 +1,14 @@
+artifact_uri: file:///c:\Users\poorv\Desktop\Real_Estate_Investment_Advisor\notebooks\mlruns/906221706470023588/8efe3e4ddc9e44d4b8c1e0b66c640d5f/artifacts
+end_time: 1777958605274
+entry_point_name: ''
+experiment_id: '906221706470023588'
+lifecycle_stage: active
+run_id: 8efe3e4ddc9e44d4b8c1e0b66c640d5f
+run_name: Gradient_Boosting
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1777958514793
+status: 3
+tags: []
+user_id: poorv

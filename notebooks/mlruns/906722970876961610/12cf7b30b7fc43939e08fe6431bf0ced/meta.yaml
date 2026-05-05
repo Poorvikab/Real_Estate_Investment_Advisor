@@ -1,0 +1,14 @@
+artifact_uri: file:///c:\Users\poorv\Desktop\Real_Estate_Investment_Advisor\notebooks\mlruns/906722970876961610/12cf7b30b7fc43939e08fe6431bf0ced/artifacts
+end_time: 1777960302406
+entry_point_name: ''
+experiment_id: '906722970876961610'
+lifecycle_stage: active
+run_id: 12cf7b30b7fc43939e08fe6431bf0ced
+run_name: Decision_Tree
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1777960295876
+status: 3
+tags: []
+user_id: poorv

@@ -1,0 +1,10 @@
+artifact_location: file:///c:\Users\poorv\Desktop\Real_Estate_Investment_Advisor\notebooks\mlruns/906722970876961610/models/m-f7d692d75f2a4648a93bf7ea8ead8bed/artifacts
+creation_timestamp: 1777960404851
+experiment_id: '906722970876961610'
+last_updated_timestamp: 1777960410671
+model_id: m-f7d692d75f2a4648a93bf7ea8ead8bed
+model_type: null
+name: Gradient_Boosting
+source_run_id: 2a3b6658a12a45d3ae53402009bdab2d
+status: 2
+status_message: null

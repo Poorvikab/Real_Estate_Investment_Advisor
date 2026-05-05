@@ -1,0 +1,10 @@
+artifact_location: file:///c:\Users\poorv\Desktop\Real_Estate_Investment_Advisor\notebooks\mlruns/906722970876961610/models/m-1ffbc83e352a4a25bcac87b4a25d8e3a/artifacts
+creation_timestamp: 1777958654414
+experiment_id: '906722970876961610'
+last_updated_timestamp: 1777958659873
+model_id: m-1ffbc83e352a4a25bcac87b4a25d8e3a
+model_type: null
+name: Linear_Regression
+source_run_id: 9599f2377e974ac78f12d705408b379e
+status: 2
+status_message: null

@@ -1,0 +1,23 @@
+artifact_path: file:///c:\Users\poorv\Desktop\Real_Estate_Investment_Advisor\notebooks\mlruns/906722970876961610/models/m-1ffbc83e352a4a25bcac87b4a25d8e3a/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.11.8
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.8.0
+    skops_trusted_types: null
+mlflow_version: 3.11.1
+model_id: m-1ffbc83e352a4a25bcac87b4a25d8e3a
+model_size_bytes: 1451
+model_uuid: m-1ffbc83e352a4a25bcac87b4a25d8e3a
+prompts: null
+run_id: 9599f2377e974ac78f12d705408b379e
+utc_time_created: '2026-05-05 05:24:14.491405'

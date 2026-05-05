@@ -1,0 +1,10 @@
+artifact_location: file:///c:\Users\poorv\Desktop\Real_Estate_Investment_Advisor\notebooks\mlruns/906221706470023588/models/m-5f17a2a7e7754abeb0a1e37fb1d0d888/artifacts
+creation_timestamp: 1777958488346
+experiment_id: '906221706470023588'
+last_updated_timestamp: 1777958493924
+model_id: m-5f17a2a7e7754abeb0a1e37fb1d0d888
+model_type: null
+name: Logistic_Regression
+source_run_id: c440f6f293004f19b998e8edbc295290
+status: 2
+status_message: null

@@ -1,0 +1,14 @@
+artifact_uri: file:///c:\Users\poorv\Desktop\Real_Estate_Investment_Advisor\notebooks\mlruns/906221706470023588/c440f6f293004f19b998e8edbc295290/artifacts
+end_time: 1777958493953
+entry_point_name: ''
+experiment_id: '906221706470023588'
+lifecycle_stage: active
+run_id: c440f6f293004f19b998e8edbc295290
+run_name: Logistic_Regression
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1777958487816
+status: 3
+tags: []
+user_id: poorv

@@ -1,0 +1,10 @@
+artifact_location: file:///c:\Users\poorv\Desktop\Real_Estate_Investment_Advisor\notebooks\mlruns/906221706470023588/models/m-a991923b118d4dc7b925e15da17d3f06/artifacts
+creation_timestamp: 1777960258829
+experiment_id: '906221706470023588'
+last_updated_timestamp: 1777960264616
+model_id: m-a991923b118d4dc7b925e15da17d3f06
+model_type: null
+name: XGBoost
+source_run_id: 65958a297fac49c1a3dfa20113118beb
+status: 2
+status_message: null

@@ -1,0 +1,10 @@
+artifact_location: file:///c:\Users\poorv\Desktop\Real_Estate_Investment_Advisor\notebooks\mlruns/906722970876961610/models/m-d1588d4201454f1694da9d7d9a253f56/artifacts
+creation_timestamp: 1777958661516
+experiment_id: '906722970876961610'
+last_updated_timestamp: 1777958666823
+model_id: m-d1588d4201454f1694da9d7d9a253f56
+model_type: null
+name: Decision_Tree
+source_run_id: 9ddb65a4643449979adb60e40d70350f
+status: 2
+status_message: null

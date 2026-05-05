@@ -1,0 +1,98 @@
+{
+  "feature_columns": [
+    "State",
+    "City",
+    "Property_Type",
+    "BHK",
+    "Size_in_SqFt",
+    "Price_in_Lakhs",
+    "Price_per_SqFt",
+    "Furnished_Status",
+    "Floor_No",
+    "Total_Floors",
+    "Age_of_Property",
+    "Nearby_Schools",
+    "Nearby_Hospitals",
+    "Public_Transport_Accessibility",
+    "Parking_Space",
+    "Security",
+    "Facing",
+    "Owner_Type",
+    "Availability_Status",
+    "Amenities_Count"
+  ],
+  "best_clf_path": "../app/xgboost_classification.pkl",
+  "best_reg_path": "../app/xgboost_regression.pkl",
+  "best_clf_name": "XGBoost",
+  "best_reg_name": "XGBoost",
+  "appreciation_threshold": 7.0,
+  "clf_results": {
+    "Logistic_Regression": {
+      "accuracy": 0.7854,
+      "precision": 0.7767815208573502,
+      "recall": 0.7677991137370753,
+      "f1": 0.7722641989982172,
+      "roc_auc": 0.9008540639877163
+    },
+    "Decision_Tree": {
+      "accuracy": 0.91664,
+      "precision": 0.9185493205298582,
+      "recall": 0.9042836041358937,
+      "f1": 0.9113606397005657,
+      "roc_auc": 0.9784313456679298
+    },
+    "Random_Forest": {
+      "accuracy": 0.9806,
+      "precision": 0.9824226213221245,
+      "recall": 0.9765351339945136,
+      "f1": 0.9794700304774805,
+      "roc_auc": 0.9986857677273341
+    },
+    "Gradient_Boosting": {
+      "accuracy": 0.9722,
+      "precision": 0.9747158728131784,
+      "recall": 0.9664064148554548,
+      "f1": 0.9705433584809697,
+      "roc_auc": 0.9972513479629833
+    },
+    "XGBoost": {
+      "accuracy": 0.99296,
+      "precision": 0.992655438774218,
+      "recall": 0.9924878666385314,
+      "f1": 0.9925716456337315,
+      "roc_auc": 0.9998502319059065
+    }
+  },
+  "reg_results": {
+    "Linear_Regression": {
+      "rmse": 17.584314109097555,
+      "mae": 14.192965152835727,
+      "r2": 0.9922855544749957,
+      "adj_r2": 0.9922824674002143
+    },
+    "Decision_Tree": {
+      "rmse": 19.096186458170468,
+      "mae": 14.16057493819869,
+      "r2": 0.9909019746244038,
+      "adj_r2": 0.990898333885143
+    },
+    "Random_Forest": {
+      "rmse": 3.993085592233806,
+      "mae": 2.884095712,
+      "r2": 0.9996021942194439,
+      "adj_r2": 0.9996020350302722
+    },
+    "Gradient_Boosting": {
+      "rmse": 4.632940239884152,
+      "mae": 3.4373495465841897,
+      "r2": 0.9994644904166018,
+      "adj_r2": 0.999464276122765
+    },
+    "XGBoost": {
+      "rmse": 1.7091609908786898,
+      "mae": 1.3124671554443357,
+      "r2": 0.9999271180817129,
+      "adj_r2": 0.9999270889166962
+    }
+  }
+}
